@@ -14,6 +14,7 @@
 
 ## [Unreleased][]
 ### Added
+- Installation: initial support for [foo_js_panel](https://github.com/santiagorod92/foo_js_panel) v1.17.2+. Note any errors regarding scripts on such JS-Host should be reported to component dev first.
 ### Changed
 - Helpers: updated helpers.
 - Helpers: replaced nircmd.exe with nircmdc.exe so all recycle bin errors are directly handled by console.
@@ -22,6 +23,8 @@
 - Installation: package description will now contain the build timestamp ('Package built: YYYY/MM/DD hh:mm') as first line; meant to be used on nightlies (which don't follow semVer).
 - Installation: new installations will use D2D draw mode by default.
 - Installation: added support for [foo_component_update_checker](https://github.com/p2ashiura/foo_component_update_checker). Those who use that component, will get automatic notifications about package updates from now on (not nightlies).
+- Installation: minimum JSplitter version is now v4.4.6+ or v3.9.14+.
+- Installation: minimum foobar2000 version is now v1.6.20.
 ### Removed
 ### Fixed
 
